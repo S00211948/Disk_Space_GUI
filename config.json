@@ -1,0 +1,13 @@
+{
+    "Devices":{
+        "Sheet-Name":"Desktop Tracker",
+        "Match-Column":"Serial",
+        "Info-Column":"Location"
+    },
+    "Data":{
+        "Match-Column":"Serial number",
+        "Test-Column":"Free storage",
+        "Output-Columns":["Serial number","Free storage","Device name"]
+    },
+    "Output-Location":"C:/Reports/"
+}
